@@ -1,0 +1,75 @@
+html,body{
+    margin: 0px;
+    padding: 0px;
+}
+div, ul{
+    display: flex;
+ 
+}
+
+.height-800{
+    height: 800px;
+}
+
+.width-1000{
+    width: 1000px;
+}
+
+.blu-background{
+    background-color:  #004494;
+}
+
+.justify-center{
+    justify-content: center;
+}
+
+.divider{
+    height: 3px;
+    background-color: rgb(194, 225, 253);
+}
+.column{
+    flex-direction: column;
+}
+
+.grow-2{
+    flex-grow: 2;
+    flex-basis: 0;
+
+
+}
+
+.grow-1{
+    flex-grow: 1;
+    flex-basis: 0;
+}
+
+.color{
+    color: white;
+}
+
+.row-gap-16{
+row-gap: 16px;
+}
+
+.margin-0{
+    margin: 0;
+}
+
+.padding{
+    padding: 32px;
+}
+
+.white-link{
+    color: white;
+    text-decoration: none;
+}
+
+.white-link:hover{
+    text-decoration: underline;
+}
+/* serve per mettere l'effetto sottolineatura quando vai su un link */
+
+.font-size{
+    font-size: 1em;
+}
+/* misura del browser, puoi camnbiare la misura del browser */
